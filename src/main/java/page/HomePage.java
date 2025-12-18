@@ -31,11 +31,12 @@ public class HomePage {
         driver.findElement(By.linkText("Account")).click();
         return new LoginPage(driver);
     }
-
+//this is for clicking the store
     public Store clickStore(){
         driver.findElement(By.linkText("Store")).click();
         return new Store(driver);
     }
+//    this is to hover in checkout button oN Menu
     public void hover(){
 
         wait.until(ExpectedConditions.presenceOfElementLocated(cartIcon));
